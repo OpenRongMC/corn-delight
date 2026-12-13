@@ -1,0 +1,13 @@
+recipes:
+  - id: corn_delight:cutting_wild_corn
+    input:
+      - "corn_delight:wild_corn"
+    tools:
+      - "#forge:tools/knives"
+    results:
+      - id: corn_delight:corn_seeds
+        count: 1
+        chance: 1
+      - id: farmersdelight:straw
+        count: 1
+        chance: 0.5

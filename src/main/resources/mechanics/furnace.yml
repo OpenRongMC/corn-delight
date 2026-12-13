@@ -1,0 +1,73 @@
+recipes:
+  - type: smelting
+    time: 200
+    result: corn_delight:popcorn
+    count: 1
+    input:
+      - "corn_delight:corn_seeds"
+  - type: campfire
+    time: 600
+    result: corn_delight:popcorn
+    count: 1
+    input:
+      - "corn_delight:corn_seeds"
+  - type: smelting
+    time: 200
+    result: corn_delight:grilled_corn
+    count: 1
+    input:
+      - "corn_delight:corn"
+  - type: smoking
+    time: 100
+    result: corn_delight:tortilla
+    count: 1
+    input:
+      - "corn_delight:tortilla_raw"
+  - type: smoking
+    time: 100
+    result: corn_delight:grilled_corn
+    count: 1
+    input:
+      - "corn_delight:corn"
+  - type: campfire
+    time: 600
+    result: corn_delight:tortilla
+    count: 1
+    input:
+      - "corn_delight:tortilla_raw"
+  - type: campfire
+    time: 600
+    result: corn_delight:grilled_corn
+    count: 1
+    input:
+      - "corn_delight:corn"
+  - type: campfire
+    time: 600
+    result: corn_delight:cornbread
+    count: 1
+    input:
+      - "corn_delight:cornbread_batter"
+  - type: smelting
+    time: 200
+    result: corn_delight:tortilla
+    count: 1
+    input:
+      - "corn_delight:tortilla_raw"
+  - type: smelting
+    time: 200
+    result: corn_delight:cornbread
+    count: 1
+    input:
+      - "corn_delight:cornbread_batter"
+  - type: smoking
+    time: 100
+    result: corn_delight:popcorn
+    count: 1
+    input:
+      - "corn_delight:corn_seeds"
+  - type: smoking
+    time: 100
+    result: corn_delight:cornbread
+    count: 1
+    input:
+      - "corn_delight:cornbread_batter"

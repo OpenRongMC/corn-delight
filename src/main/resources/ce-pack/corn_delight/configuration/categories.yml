@@ -1,0 +1,35 @@
+categories:
+  corn_delight:all:
+    priority: 14
+    name: "<!i><white>玉米乐事</white>"
+    icon: corn_delight:corn
+    list:
+      - corn_delight:boiled_corn
+      - corn_delight:caramel_popcorn
+      - corn_delight:classic_corn_dog
+      - corn_delight:cob_pipe
+      - corn_delight:cob_pipe_model
+      - corn_delight:corn
+      - corn_delight:corn_crate
+      - corn_delight:corn_crop
+      - corn_delight:corn_dog
+      - corn_delight:corn_kernel_bag
+      - corn_delight:corn_popsicle
+      - corn_delight:corn_seeds
+      - corn_delight:corn_soup
+      - corn_delight:cornbread
+      - corn_delight:cornbread_batter
+      - corn_delight:cornbread_stuffing
+      - corn_delight:corncob
+      - corn_delight:creamed_corn
+      - corn_delight:creamy_corn_drink
+      - corn_delight:grilled_corn
+      - corn_delight:nachos_block
+      - corn_delight:nachos_bowl
+      - corn_delight:popcorn
+      - corn_delight:popcorn_box
+      - corn_delight:taco
+      - corn_delight:tortilla
+      - corn_delight:tortilla_chip
+      - corn_delight:tortilla_raw
+      - corn_delight:wild_corn

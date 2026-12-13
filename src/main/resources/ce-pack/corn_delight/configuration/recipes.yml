@@ -1,0 +1,166 @@
+recipes:
+  corn_delight:corn_seeds_from_bag:
+    type: shapeless
+    ingredients:
+      - "corn_delight:corn_kernel_bag"
+    result:
+      id: corn_delight:corn_seeds
+      count: 9
+  corn_delight:popcorn_box:
+    type: shapeless
+    ingredients:
+      - "corn_delight:caramel_popcorn"
+      - "corn_delight:caramel_popcorn"
+      - "corn_delight:caramel_popcorn"
+      - "corn_delight:caramel_popcorn"
+      - "minecraft:paper"
+    result:
+      id: corn_delight:popcorn_box
+      count: 1
+  corn_delight:popcorn:
+    type: smelting
+    ingredient:
+      - "corn_delight:corn_seeds"
+    time: 200
+    experience: 0.5
+    result:
+      id: corn_delight:popcorn
+      count: 1
+  corn_delight:popcorn_from_campfire_cooking:
+    type: campfire_cooking
+    ingredient:
+      - "corn_delight:corn_seeds"
+    time: 600
+    experience: 0.5
+    result:
+      id: corn_delight:popcorn
+      count: 1
+  corn_delight:grilled_corn:
+    type: smelting
+    ingredient:
+      - "corn_delight:corn"
+    time: 200
+    experience: 0.5
+    result:
+      id: corn_delight:grilled_corn
+      count: 1
+  corn_delight:tortilla_from_smoking:
+    type: smoking
+    ingredient:
+      - "corn_delight:tortilla_raw"
+    time: 100
+    experience: 0.5
+    result:
+      id: corn_delight:tortilla
+      count: 1
+  corn_delight:organic_compost_from_corncob:
+    type: shapeless
+    ingredients:
+      - "minecraft:dirt"
+      - "farmersdelight:straw"
+      - "farmersdelight:straw"
+      - "minecraft:bone_meal"
+      - "minecraft:bone_meal"
+      - "corn_delight:corncob"
+      - "corn_delight:corncob"
+      - "corn_delight:corncob"
+      - "corn_delight:corncob"
+    result:
+      id: farmersdelight:organic_compost
+      count: 1
+  corn_delight:grilled_corn_from_smoking:
+    type: smoking
+    ingredient:
+      - "corn_delight:corn"
+    time: 100
+    experience: 0.5
+    result:
+      id: corn_delight:grilled_corn
+      count: 1
+  corn_delight:tortilla_from_campfire_cooking:
+    type: campfire_cooking
+    ingredient:
+      - "corn_delight:tortilla_raw"
+    time: 600
+    experience: 0.5
+    result:
+      id: corn_delight:tortilla
+      count: 1
+  corn_delight:grilled_corn_from_campfire_cooking:
+    type: campfire_cooking
+    ingredient:
+      - "corn_delight:corn"
+    time: 600
+    experience: 0.5
+    result:
+      id: corn_delight:grilled_corn
+      count: 1
+  corn_delight:cornbread_from_campfire_cooking:
+    type: campfire_cooking
+    ingredient:
+      - "corn_delight:cornbread_batter"
+    time: 600
+    experience: 0.5
+    result:
+      id: corn_delight:cornbread
+      count: 1
+  corn_delight:corn_from_crate:
+    type: shapeless
+    ingredients:
+      - "corn_delight:corn_crate"
+    result:
+      id: corn_delight:corn
+      count: 9
+  corn_delight:classic_corn_dog_from_crafting:
+    type: shapeless
+    ingredients:
+      - "corn_delight:corn_dog"
+      - "farmersdelight:tomato_sauce"
+    result:
+      id: corn_delight:classic_corn_dog
+      count: 1
+  corn_delight:tortilla:
+    type: smelting
+    ingredient:
+      - "corn_delight:tortilla_raw"
+    time: 200
+    experience: 0.5
+    result:
+      id: corn_delight:tortilla
+      count: 1
+  corn_delight:cornbread:
+    type: smelting
+    ingredient:
+      - "corn_delight:cornbread_batter"
+    time: 200
+    experience: 0.5
+    result:
+      id: corn_delight:cornbread
+      count: 1
+  corn_delight:paper_from_corncob:
+    type: shapeless
+    ingredients:
+      - "corn_delight:corncob"
+      - "corn_delight:corncob"
+      - "corn_delight:corncob"
+    result:
+      id: minecraft:paper
+      count: 1
+  corn_delight:popcorn_from_smoking:
+    type: smoking
+    ingredient:
+      - "corn_delight:corn_seeds"
+    time: 100
+    experience: 0.5
+    result:
+      id: corn_delight:popcorn
+      count: 1
+  corn_delight:cornbread_from_smoking:
+    type: smoking
+    ingredient:
+      - "corn_delight:cornbread_batter"
+    time: 100
+    experience: 0.5
+    result:
+      id: corn_delight:cornbread
+      count: 1

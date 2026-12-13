@@ -1,0 +1,252 @@
+items:
+  corn_delight:boiled_corn:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/boiled_corn
+    data:
+      item_name: "<!i><lang:item.corn_delight.boiled_corn>"
+  corn_delight:caramel_popcorn:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/caramel_popcorn
+    data:
+      item_name: "<!i><lang:item.corn_delight.caramel_popcorn>"
+  corn_delight:classic_corn_dog:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/classic_corn_dog
+    data:
+      item_name: "<!i><lang:item.corn_delight.classic_corn_dog>"
+  corn_delight:cob_pipe:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/cob_pipe
+    data:
+      item_name: "<!i><lang:item.corn_delight.cob_pipe>"
+  corn_delight:cob_pipe_model:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/cob_pipe_model
+    data:
+      item_name: "<!i><lang:item.corn_delight.cob_pipe_model>"
+  corn_delight:corn:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/corn
+    data:
+      item_name: "<!i><lang:item.corn_delight.corn>"
+  corn_delight:corn_crate:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/corn_crate
+    data:
+      item_name: "<!i><lang:item.corn_delight.corn_crate>"
+    behavior:
+      type: block_item
+      block: corn_delight:corn_crate
+  corn_delight:corn_dog:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/corn_dog
+    data:
+      item_name: "<!i><lang:item.corn_delight.corn_dog>"
+  corn_delight:corn_kernel_bag:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/corn_kernel_bag
+    data:
+      item_name: "<!i><lang:item.corn_delight.corn_kernel_bag>"
+    behavior:
+      type: block_item
+      block: corn_delight:corn_kernel_bag
+  corn_delight:corn_popsicle:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/corn_popsicle
+    data:
+      item_name: "<!i><lang:item.corn_delight.corn_popsicle>"
+  corn_delight:corn_seeds:
+    material: wheat_seeds
+    model:
+      type: minecraft:model
+      path: corn_delight:item/corn_seeds
+    data:
+      item_name: "<!i><lang:item.corn_delight.corn_seeds>"
+  corn_delight:corn_soup:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/corn_soup
+    data:
+      item_name: "<!i><lang:item.corn_delight.corn_soup>"
+  corn_delight:cornbread:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/cornbread
+    data:
+      item_name: "<!i><lang:item.corn_delight.cornbread>"
+      food:
+        nutrition: 4
+        saturation: 0.5
+        can_always_eat: false
+  corn_delight:cornbread_batter:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/cornbread_batter
+    data:
+      item_name: "<!i><lang:item.corn_delight.cornbread_batter>"
+  corn_delight:cornbread_stuffing:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/cornbread_stuffing
+    data:
+      item_name: "<!i><lang:item.corn_delight.cornbread_stuffing>"
+  corn_delight:corncob:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/corncob
+    data:
+      item_name: "<!i><lang:item.corn_delight.corncob>"
+  corn_delight:creamed_corn:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/creamed_corn
+    data:
+      item_name: "<!i><lang:item.corn_delight.creamed_corn>"
+  corn_delight:creamy_corn_drink:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/creamy_corn_drink
+    data:
+      item_name: "<!i><lang:item.corn_delight.creamy_corn_drink>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  corn_delight:grilled_corn:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/grilled_corn
+    data:
+      item_name: "<!i><lang:item.corn_delight.grilled_corn>"
+      food:
+        nutrition: 6
+        saturation: 0.2
+        can_always_eat: false
+  corn_delight:nachos_block:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/nachos_block
+    data:
+      item_name: "<!i><lang:item.corn_delight.nachos_block>"
+    behavior:
+      type: block_item
+      block: corn_delight:nachos_block
+  corn_delight:nachos_bowl:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/nachos_bowl
+    data:
+      item_name: "<!i><lang:item.corn_delight.nachos_bowl>"
+  corn_delight:popcorn:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/popcorn
+    data:
+      item_name: "<!i><lang:item.corn_delight.popcorn>"
+      food:
+        nutrition: 3
+        saturation: 0.5
+        can_always_eat: false
+  corn_delight:popcorn_box:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/popcorn_box
+    data:
+      item_name: "<!i><lang:item.corn_delight.popcorn_box>"
+    behavior:
+      type: block_item
+      block: corn_delight:popcorn_box
+  corn_delight:taco:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/taco
+    data:
+      item_name: "<!i><lang:item.corn_delight.taco>"
+  corn_delight:tortilla:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/tortilla
+    data:
+      item_name: "<!i><lang:item.corn_delight.tortilla>"
+      food:
+        nutrition: 3
+        saturation: 0.4
+        can_always_eat: false
+  corn_delight:tortilla_chip:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/tortilla_chip
+    data:
+      item_name: "<!i><lang:item.corn_delight.tortilla_chip>"
+  corn_delight:tortilla_raw:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/tortilla_raw
+    data:
+      item_name: "<!i><lang:item.corn_delight.tortilla_raw>"
+  corn_delight:wild_corn:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:item/wild_corn
+    data:
+      item_name: "<!i><lang:item.corn_delight.wild_corn>"
+  corn_delight:corn_crop:
+    material: paper
+    model:
+      type: minecraft:model
+      path: corn_delight:block/corn_crop_stage7
+    data:
+      item_name: "<!i><lang:item.corn_delight.corn_crop>"
+    behavior:
+      type: block_item
+      block: corn_delight:corn_crop

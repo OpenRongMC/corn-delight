@@ -1,0 +1,5 @@
+author: "爱玩电脑的小融融, MCMOD Modding Group"
+description: corn_delight from Farmer's Delight sources
+version: 1.0.0
+namespace: corn_delight
+enable: true

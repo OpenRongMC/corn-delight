@@ -1,0 +1,10 @@
+recipes:
+  - id: corn_delight:cooking_creamy_corn_drink
+    time: 200
+    container: minecraft:glass_bottle
+    result: corn_delight:creamy_corn_drink
+    count: 1
+    ingredients:
+      - ["corn_delight:corn"]
+      - ["minecraft:milk_bucket", "farmersdelight:milk_bottle"]
+      - ["minecraft:sugar"]

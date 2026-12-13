@@ -1,0 +1,8 @@
+blocks:
+  corn_delight:popcorn_box:
+    property: servings
+    direction: down
+    max: 4
+    leftovers: true
+    needs_bowl: false
+    serving: corn_delight:popcorn
